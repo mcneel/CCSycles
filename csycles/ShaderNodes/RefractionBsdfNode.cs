@@ -58,9 +58,9 @@ namespace ccl.ShaderNodes
 	{
 		public enum RefractionDistribution
 		{
-			Sharp = 27,
-			Beckmann = 28,
-			GGX = 29
+			Sharp = 21,
+			Beckmann = 22,
+			GGX = 23
 		}
 		public RefractionBsdfInputs ins => (RefractionBsdfInputs)inputs;
 		public RefractionBsdfOutputs outs => (RefractionBsdfOutputs)outputs;
